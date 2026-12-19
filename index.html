@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sujith Srinivasa D G - Portfolio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#070B1E;font-family:Arial,sans-serif;color:#fff;overflow-x:hidden}
+.glow1{position:fixed;width:500px;height:500px;background:#0ea5e9;opacity:.18;filter:blur(120px);border-radius:50%;top:-100px;left:-100px;z-index:0}
+.glow2{position:fixed;width:450px;height:450px;background:#7c3aed;opacity:.15;filter:blur(120px);border-radius:50%;bottom:-100px;right:-100px;z-index:0}
+.box{position:relative;z-index:1;max-width:520px;margin:auto;padding:16px;padding-bottom:40px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 4px}
+.logo{font-weight:900;font-size:18px;color:#67e8f9}
+.logo span{color:#fff}
+.navlink{font-size:12px;color:#94a3b8;text-decoration:none;margin-left:10px}
+.head{background:rgba(255,255,255,.06);border:1px solid rgba(103,232,249,.25);backdrop-filter:blur(10px);border-radius:24px;padding:24px;text-align:center;margin-top:10px;box-shadow:0 0 40px rgba(14,165,233,.15)}
+.head small{color:#67e8f9;font-size:11px;letter-spacing:1px;font-weight:800;border:1px solid rgba(103,232,249,.4);padding:5px 10px;border-radius:20px}
+.head h1{font-size:29px;margin:14px 0 6px;line-height:1.2}
+.head h1 span{color:#67e8f9}
+.head p{font-size:13px;color:#94a3b8;line-height:1.6}
+.btn{display:inline-block;background:#67e8f9;color:#000;padding:10px 18px;border-radius:20px;font-weight:900;text-decoration:none;margin:14px 5px 0;font-size:13px}
+.btn2{display:inline-block;background:transparent;color:#fff;border:1px solid #67e8f9;padding:10px 18px;border-radius:20px;font-weight:800;text-decoration:none;margin:14px 5px 0;font-size:13px}
+.top{background:linear-gradient(135deg,rgba(245,158,11,.25),rgba(239,68,68,.25));border:1px solid rgba(245,158,11,.4);border-radius:20px;padding:16px;margin-top:14px}
+.top h3{color:#fbbf24;margin-bottom:8px}
+.top p{font-size:13px;line-height:1.6;color:#e2e8f0}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:16px;margin-top:14px}
+.card h3{margin-bottom:10px;color:#fff}
+.small{font-size:13px;color:#94a3b8;line-height:1.6}
+.proj{background:#0B102A;border:1px solid rgba(103,232,249,.2);border-radius:14px;padding:13px;margin-top:10px}
+.proj b{font-size:14px}
+.proj p{font-size:12px;color:#94a3b8;line-height:1.5;margin-top:5px}
+.proj span{font-size:11px;color:#67e8f9}
+.badge{display:inline-block;background:rgba(103,232,249,.15);border:1px solid rgba(103,232,249,.3);color:#a5f3fc;padding:5px 10px;border-radius:20px;font-size:12px;margin:4px 4px 0 0}
+.row{display:flex;justify-content:space-between;font-size:13px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.row b{color:#67e8f9;text-align:right;margin-left:8px}
+.footer{text-align:center;margin-top:16px;font-size:12px;color:#64748b}
+</style>
+</head>
+<body>
+<div class="glow1"></div><div class="glow2"></div>
+<div class="box">
+<div class="nav"><div class="logo">S<span>ujith.</span></div><div><a class="navlink" href="#about">About</a><a class="navlink" href="#projects">Projects</a><a class="navlink" href="#certs">Certs</a></div></div>
+<div class="head">
+<small>WELCOME TO MY WORLD</small>
+<h1>Hi, I Am<br><span>Sujith Srinivasa D G</span></h1>
+<p>B.Tech AI and Data Science Student<br>KPR Institute of Engineering and Technology, Coimbatore<br>Roll: 26AD163 | 📞 9344059595</p>
+<a class="btn" href="https://www.linkedin.com/in/sujith-srinivasa-dg-4302a6431">LinkedIn →</a>
+<a class="btn2" href="https://github.com/Sujith-Srinivasa">GitHub</a>
+<a class="btn2" href="mailto:26ad163@kpriet.ac.in">Email</a>
+</div>
+<div class="top">
+<h3>🏆 Top Achievement</h3>
+<p><b>COMPUTE 50 - National Level Hackathon, PSG Tech</b><br>Secured <b>Top 20 Teams in Round 1</b> and Qualified for Round 2. Certificate of Appreciation from PSG College of Technology.</p>
+</div>
+<div class="card" id="about"><h3>👋 About Me</h3>
+<p class="small">AI&DS undergraduate interested in applying programming, data and AI knowledge to practical projects. Enjoys collaborative problem-solving, learning emerging technologies and building useful solutions.</p>
+<p><span class="badge">Python</span><span class="badge">C</span><span class="badge">C++</span><span class="badge">HTML</span><span class="badge">MATLAB</span><span class="badge">Flask</span><span class="badge">SQLite</span><span class="badge">Gemini AI</span><span class="badge">AWS Cloud</span><span class="badge">Cybersecurity</span></p>
+<p class="small" style="margin-top:10px"><b style="color:#fff">Languages:</b> Tamil • English • Telugu<br><b style="color:#fff">Strengths:</b> Team Collaboration • Problem Solving • Communication</p>
+</div>
+<div class="card" id="projects"><h3>🚀 Project Experience</h3>
+<div class="proj"><b>♻️ EcoTransform AI - Waste-to-Wealth Platform</b><p>Web platform that identifies waste from images, text, manual selection or barcode. Provides English + Tamil disposal guidance, environmental impact, upcycling suggestions and recycling-centre info.</p><span>Python • Flask • SQLite • Gemini Vision • OCR • HTML • CSS • JS • Docker • Render</span></div>
+<div class="proj"><b>🚦 FlowGuard AI - Traffic Management</b><p>Software-based traffic management concept that analyses authorised video feeds, identifies traffic conditions, anticipates congestion and gives explainable recommendations with human oversight.</p></div>
+<div class="proj"><b>💰 Trash to Cash / Waste to Wealth</b><p>Waste classification and value estimation from camera/gallery input, with bill generation and voice output. Converts waste into useful products.</p></div>
+<div class="proj"><b>🤖 Create Image Captioning Models</b><p>Google Cloud - Built AI model that generates captions for images using Deep Learning.</p></div>
+</div>
+<div class="card" id="certs"><h3>📜 Certifications & Learning</h3>
+<div class="row"><span>MATLAB Onramp - MathWorks</span><b>Sep 2026</b></div>
+<div class="row"><span>AWS Cloud Practitioner Essentials</span><b>Nov 2026</b></div>
+<div class="row"><span>Gemini Certified Student (K12) - Google</span><b>2026</b></div>
+<div class="row"><span>Google Analytics Certification</span><b>Nov 2026</b></div>
+<div class="row"><span>Data Fundamentals - IBM SkillsBuild</span><b>Nov 2026</b></div>
+<div class="row"><span>Intro to Cybersecurity - Cisco</span><b>Nov 2026</b></div>
+<div class="row"><span>C Programming Basics</span><b>Nov 2026</b></div>
+<div class="row"><span>Image Captioning Models - Google Cloud</span><b>Nov 2026</b></div>
+<div class="row"><span>Machine Learning Onramp</span><b>Nov 2026</b></div>
+<div class="row"><span>Hands-Only CPR - AHA / AIIMS</span><b>Oct 2026</b></div>
+</div>
+<div class="card"><h3>🏆 Hackathons & Achievements</h3>
+<div class="row"><span>COMPUTE 50 - Top 20, PSG Tech</span><b>National</b></div>
+<div class="row"><span>Swadeshi Knowledge Quiz - 18/20 (90%) Distinction</span><b>2026</b></div>
+<div class="row"><span>IGEN GreenDay - SDG 13 - Cloth Bag + Water Bottle</span><b>Nov 2026</b></div>
+<div class="row"><span>Electrotech Expo - CODISSIA</span><b>2026</b></div>
+</div>
+<div class="card"><h3>📚 Education</h3>
+<p class="small"><b>B.Tech, AI and Data Science</b><br>KPR Institute of Engineering and Technology, Coimbatore (2026 - 2030) - 26AD163</p>
+<p class="small" style="margin-top:8px"><b>HSC - 94% | 2026</b><br>Swamy Matric Hr. Sec. School, Palani</p>
+<p class="small" style="margin-top:8px"><b>SSLC - 98% | 2024</b><br>Swamy Matric Hr. Sec. School, Palani</p>
+</div>
+<div class="card"><h3>❤️ Interests</h3><p class="small">AI Tools • Team Projects • Technology • Music • Travelling</p></div>
+<p class="footer">Made by Sujith Srinivasa D G • 2026 • 9344059595 • 26ad163@kpriet.ac.in</p>
+</div>
+</body>
+</html>
